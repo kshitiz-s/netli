@@ -1,0 +1,6 @@
+
+{
+  "name": "Todo Life",
+  "description": "A sleek and modern Todo application built with React, TypeScript, and Tailwind CSS, featuring smooth animations and local storage persistence.",
+  "requestFramePermissions": []
+}
