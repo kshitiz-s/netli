@@ -1,6 +1,6 @@
 import React, { useState, useCallback } from 'react';
 import { type Todo } from './types';
-import { useLocalStorage } from './hooks/useLocalStorage';
+import { useLocalStorage } from './hooks/useLocalStorage.js';
 import Header from './components/Header';
 import TodoInput from './components/TodoInput';
 import TodoList from './components/TodoList';
